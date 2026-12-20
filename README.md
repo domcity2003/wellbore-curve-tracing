@@ -33,15 +33,12 @@ a clean polyline that analysis software can use.
 
 ```mermaid
 flowchart LR
-    A[Scanned log<br/>TIFF, up to 150k px tall] --> B[Tile 1,024 px<br/>+ mirrored copy]
-    B --> C[U-Net<br/>ResNet34 encoder]
-    C --> D[Curve probability<br/>per pixel]
-    C --> E[4-D identity code<br/>per pixel]
-    D --> F[Curve builder<br/>per 1,600-row window]
-    E --> F
-    F --> G[Mean-shift clustering<br/>separates crossing curves]
-    G --> H[Trace, drop short pieces,<br/>stitch across windows]
-    H --> I[Polylines<br/>x, y points]
+    A["Scanned log<br/>up to 150k px tall"] --> B["U-Net on tiles<br/>+ mirrored copy"]
+    B --> C["Curve probability<br/>per pixel"]
+    B --> D["Which-curve code<br/>per pixel"]
+    C --> E["Curve builder<br/>cluster · trace · stitch"]
+    D --> E
+    E --> F["Polylines<br/>x, y points"]
 ```
 
 1. **Pixel model.** A U-Net is trained to answer two questions for every pixel:
