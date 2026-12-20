@@ -9,3 +9,4 @@ __pycache__/
 baseline/kernel-metadata.original.json
 weights_ds/
 out_v1/
+!docs/img/*.png

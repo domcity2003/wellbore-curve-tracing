@@ -1,0 +1,7 @@
+version,change,curve_pq_unseen
+v1,Mask + skeleton tracer,0.3985
+v2,Per-pixel curve identity,0.5493
+v3,"Pretrained encoder, 2,750 wells",0.6842
+v3.2,Stricter curve builder,0.6876
+v3.5,Mirror averaging,0.7129
+v3.7,Tuned clustering width,0.714
