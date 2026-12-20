@@ -1,0 +1,11 @@
+data/
+*.tif
+*.png
+*.zip
+*.pt
+*.npy
+__pycache__/
+.venv/
+baseline/kernel-metadata.original.json
+weights_ds/
+out_v1/

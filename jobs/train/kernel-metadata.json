@@ -1,0 +1,19 @@
+{
+  "id": "dombavuso/rogii-v3-train",
+  "title": "rogii v3 train",
+  "code_file": "rogii_v3_train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "asimandia/rogii-wellbore-train"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

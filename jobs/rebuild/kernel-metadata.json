@@ -1,0 +1,18 @@
+{
+  "id": "dombavuso/rogii-rebuild-0",
+  "title": "rogii rebuild 0",
+  "code_file": "rogii_rebuild.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "asimandia/rogii-wellbore-test"
+  ],
+  "kernel_sources": [
+    "dombavuso/rogii-v3-infer-0"
+  ],
+  "model_sources": []
+}
